@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiplication Table Generator</title>
+</head>
+<body>
+  <h3>Multiplication Table Generator</h3>
+
+  <label for="number">Enter a number:</label>
+  <input id="number" type="number" placeholder="Enter a number">
+
+  <label for="start">Start Value:</label>
+  <input id="start" type="number" placeholder="Start of range">
+
+  <label for="end">End Value:</label>
+  <input id="end" type="number" placeholder="End of range">
+
+  <button id="generateBtn" type="button" style="background-color: rgb(77, 176, 80);">Generate</button>
+
+  <span id="errormessage"></span>
+  <div id="table">
+    <p>3</p>
+    <p>6</p>
+    <p>9</p>
+  </div>
+
+  <script>
+    document.getElementById('generateBtn').addEventListener('click', ()=>{
+      const number = document.getElementById('number').value;
+      const start = document.getElementById('start').value;
+      const end = document.getElementById('end').value;
+
+      console.log(number, start, end);
+
+      if (!number || !start || !end){
+        document.getElementById('errormessage').innerText = "All fields are required!"
+      }
+
+      else{
+
+      }
+
+    })
+  </script>  
+</body>
+</html>
